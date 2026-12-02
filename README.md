@@ -49,10 +49,7 @@
 
 ### 开发预览
 
-- **Wick** 是五章离线小故事。一个小生灵发现远处的灯灭了，修好自己的灯，背上行囊出发。
-- **INK CREW** 通过蓝牙显示 Codex 工作状态和账号额度。这个个人改版基于 [zt20 的 Codex Usage](https://github.com/zt20/codex-usage-ai-passport)。
-
-[在个人网站看这两件作品的画面](https://xiaomao361.github.io/zhou-wei.com/#in-progress)
+**Wick** 是五章离线小故事。一个小生灵发现远处的灯灭了，修好自己的灯，背上行囊出发。[看 Wick 的画面](https://xiaomao361.github.io/zhou-wei.com/#in-progress)
 
 ---
 
